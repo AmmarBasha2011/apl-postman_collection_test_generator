@@ -1,20 +1,20 @@
 {
-  "name": "postman_collection_test_generator",
-  "package": "postman-collection-test-generator",
-  "version": "1.0.0",
-  "title": "مكتبة postman_collection_test_generator — مكتبة postman_collection_test_generator للغة APL للغة APL",
-  "description": "مكتبة postman_collection_test_generator للغة APL. كلمات عربية للغة APL تلف حزمة postman_collection_test_generator.",
-  "entry": "postman_collection_test_generator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "postman-collection-test-generator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "postman_collection_test_generator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-postman_collection_test_generator"
+ "name": "postman_collection_test_generator",
+ "package": "postman-collection-test-generator",
+ "version": "1.0.0",
+ "title": "مكتبة postman_collection_test_generator للغة APL",
+ "description": "مكتبة postman_collection_test_generator للغة APL. كلمات عربية للغة APL تلف حزمة postman_collection_test_generator.",
+ "entry": "postman_collection_test_generator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "postman-collection-test-generator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "postman_collection_test_generator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-postman_collection_test_generator"
 }
