@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة postman_collection_test_generator للغة APL
 
 مكتبة postman_collection_test_generator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `postman_collection_test_generator`.
